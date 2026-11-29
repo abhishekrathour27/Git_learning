@@ -1,2 +1,3 @@
+feature = "AI"
 print("Hello python")
-print("add new feature")
+print(f"add new feature {feature}")
